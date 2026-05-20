@@ -1,2 +1,7 @@
-# demo-acercon-diseno-y-construcciones-s-r-l
-Demo web para Acercon Diseño y Construcciones S.R.L. — diseñada por eterlab.
+# Acercon Diseño y Construcciones S.R.L.
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
